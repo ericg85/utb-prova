@@ -1,10 +1,26 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-02",
+ "gerado_em": "2026-12-03",
  "atraso_pregoes": 2,
  "inclui_compras": false,
  "regra": "Decisoes do radar sem entrada (NAO_COMPRAR e ESPERAR), publicadas depois do atraso. Compras aparecem pela prova publica. Revisoes de carteira ficam de fora.",
  "itens": [
+  {
+   "data": "2026-12-01",
+   "publicado_em": "2026-12-03",
+   "mercado": "EUA",
+   "ticker": "NET",
+   "veredito": "ESPERAR",
+   "confianca": 3,
+   "notas": {
+    "tecnico": 4.0,
+    "noticias": 3.0,
+    "fundamentos": 2.0,
+    "final": 3.3
+   },
+   "risco": "ok",
+   "regimento": "v1.3"
+  },
   {
    "data": "2026-11-26",
    "publicado_em": "2026-11-30",
