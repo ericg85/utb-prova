@@ -239,27 +239,27 @@
    "codigo": "UTB-2026-12-16-01",
    "data_hora_brt": "2026-12-16 13:19",
    "sha256": "44554c8dee79b367fcaf1aa7906150a237eba74b7ea61977381e2e08488cf970",
-   "status": "aguardando",
-   "ticker": null,
-   "lado": null,
-   "preco_execucao": null,
-   "revelado_em": null,
+   "status": "revelada",
+   "ticker": "RGA",
+   "lado": "VENDA",
+   "preco_execucao": 241.11,
+   "revelado_em": "2026-12-18 18:31",
    "prova_url": "https://github.com/ericg85/utb-prova/blob/main/hashes/2026-12.csv",
    "ots_url": "https://github.com/ericg85/utb-prova/blob/main/ots/UTB-2026-12-16-01.sha256.ots.b64",
-   "reveal_url": null
+   "reveal_url": "https://github.com/ericg85/utb-prova/blob/main/reveal/UTB-2026-12-16-01.md"
   },
   {
    "codigo": "UTB-2026-12-16-02",
    "data_hora_brt": "2026-12-16 13:19",
    "sha256": "06db4dded530cb1673d5bd94fed94a416bcee01c68948e609eda82e8c6e0cd83",
-   "status": "aguardando",
-   "ticker": null,
-   "lado": null,
-   "preco_execucao": null,
-   "revelado_em": null,
+   "status": "revelada",
+   "ticker": "VOYA",
+   "lado": "VENDA",
+   "preco_execucao": 84.78,
+   "revelado_em": "2026-12-18 18:31",
    "prova_url": "https://github.com/ericg85/utb-prova/blob/main/hashes/2026-12.csv",
    "ots_url": "https://github.com/ericg85/utb-prova/blob/main/ots/UTB-2026-12-16-02.sha256.ots.b64",
-   "reveal_url": null
+   "reveal_url": "https://github.com/ericg85/utb-prova/blob/main/reveal/UTB-2026-12-16-02.md"
   }
  ]
 }
